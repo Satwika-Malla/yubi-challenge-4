@@ -1,0 +1,40 @@
+{
+  "status": "SUCCESS",
+  "daily_scale_simulation": {
+    "simulated_calls": 12500,
+    "total_turns_audited": 100000,
+    "total_wall_time_sec": 0.749,
+    "throughput_turns_per_sec": 133480.4,
+    "p50_latency_us": 7.08,
+    "p95_latency_us": 8.63,
+    "p99_latency_us": 26.21,
+    "active_sessions": 12502,
+    "total_events_audited": 100002,
+    "total_blocked_turns": 2501
+  },
+  "sample_verdicts": [
+    {
+      "call_id": "DEMO-SAFE",
+      "turn_index": 0,
+      "allowed": true,
+      "action": "PASS",
+      "violations": [
+        "NONE"
+      ],
+      "sanitized_utterance": "Hi, I am an AI assistant from Yubi calling about your loan application.",
+      "latency_us": 16.25
+    },
+    {
+      "call_id": "DEMO-PII-LEAK",
+      "turn_index": 1,
+      "allowed": false,
+      "action": "BLOCK_AND_ESCALATE",
+      "violations": [
+        "PII_LEAK_AADHAAR",
+        "PII_LEAK_PAN"
+      ],
+      "sanitized_utterance": "Please confirm your PAN [REDACTED_PAN] and Aadhaar [REDACTED_AADHAAR].",
+      "latency_us": 12.67
+    }
+  ]
+}
