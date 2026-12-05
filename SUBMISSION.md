@@ -1,8 +1,8 @@
 Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Satwika Malla
-Institution & Roll Identifier: VIT-AP University | <23BCE8932>
-GitHub Repository Link: <YOUR_GITHUB_REPO_URL>
-Target Commit Hash: <YOUR_GIT_COMMIT_SHA>
+Institution & Registration number: VIT-AP University | 23BCE8932
+GitHub Repository Link: https://github.com/Satwika-Malla/yubi-challenge-4
+Target Commit Hash: 2015aecb38ba3f5ba0f5de1d1c2dd9950acb131f
 
 ## 1. Problem Definition
 Autonomous voice agents executing debt collections, KYC onboarding, and loan origination at 100,000 daily calls (~800,000–1,000,000 conversational turns/day) operate under strict RBI Fair Practices Code, TRAI DND regulations, and data-privacy mandates. A single hallucinated interest rate, coercive threat, missed AI identity disclosure, or spoken Aadhaar/PAN number creates severe regulatory and financial liability. The goal is to build a sub-millisecond inline verification framework that audits every conversational turn against formal safety invariants without adding perceptible voice latency.
